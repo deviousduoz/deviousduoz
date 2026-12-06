@@ -1,4 +1,4 @@
-wip ⠀⠀⠀⠀⠀⠀⠀<details><summary> ⠀⠀oomf</summary>
+wip ⠀⠀⠀⠀⠀⠀⠀<details><summary>friends</summary>
 
 <p> $\color{#630a0a}\textsf{poopshampoo: }$ <a href="https://github.com/princezammery">sora</a> <a href="https://github.com/patchbreakers">sean</a> <a href="https://github.com/Chickenyaoi">chicken</a>
 
