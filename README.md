@@ -1,1 +1,1 @@
-Stop Dming me "Ur everywhere.." 😒😒 NO UNNESSCARY WHISPER. Hi I'm jay I like to talk
+<img src="https://media1.tenor.com/m/_j33PMlW11wAAAAd/mafiatrio-spokeishere-mapicc-minutetech.gif">
