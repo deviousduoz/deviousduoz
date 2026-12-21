@@ -25,5 +25,4 @@ $\color{#c20e0e}\textsf{green name: }$ <a href="https://gitHub.com/parrotsx2">ma
 <p> <img src="https://komarev.com/ghpvc/?username=bountyhunterzz&color=7d0909"> ⠀⠀⠀⠀<a href="https://github.com/pt-walk-of-fame">ty pt-walk-of-fame</a>  </p>
 </table>
 <p align="center">
-
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<a href="https://jaywalkers.atabook.org/">atabook</a>  ⠀⠀⠀⠀⠀<a href="https://roguejay.straw.page/">strawpage</a> ⠀ ⠀⠀
+⠀⠀⠀⠀⠀<a href="https://jaywalkers.atabook.org/">atabook</a>  ⠀⠀⠀⠀⠀<a href="https://roguejay.straw.page/">strawpage</a> ⠀ ⠀⠀
